@@ -1,0 +1,22 @@
+[package]
+name = "timbre"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "QR codes et planches d'etiquettes, en local, sans compte"
+license = "MIT"
+repository = "https://github.com/Samkartel/timbre"
+
+[dependencies]
+eframe = "0.32"
+lopdf = "0.48"
+png = "0.17"
+qrcode = "0.14"
+rfd = "0.18"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

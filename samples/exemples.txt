@@ -1,0 +1,7 @@
+https://github.com/Samkartel
+https://github.com/Samkartel/papier
+https://github.com/Samkartel/timbre
+WIFI:T:WPA;S:MonReseau;P:motdepasse;;
+mailto:contact@exemple.fr
+tel:+33 6 00 00 00 00
+SMSTO:+33 6 00 00 00 00:Bonjour
