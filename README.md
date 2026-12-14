@@ -9,7 +9,14 @@ tu colles une liste, tu obtiens une planche A4 à découper.
 
 ## Télécharger et installer
 
-1. Va dans **[Releases](../../releases/latest)** et télécharge `Timbre-v0.1.0.exe`.
+**Lien direct : [Timbre-v0.1.0.exe](https://github.com/Samkartel/timbre/releases/download/v0.1.0/Timbre-v0.1.0.exe)** (4,1 Mo, Windows 10/11 64 bits).
+
+> **Le bouton vert « Code → Download ZIP » télécharge le code source.** Ce ZIP contient bien
+> `Timbre.exe` à sa racine, mais ce n'est pas la voie recommandée. Pour l'application seule,
+> prends le lien direct ci-dessus, ou `Timbre-0.1.0-windows.zip` dans
+> **[Releases](../../releases/latest)** (l'exécutable + ce README + la licence).
+
+1. Télécharge `Timbre-v0.1.0.exe`.
 2. Pose-le où tu veux, double-clique. **Aucune installation, aucun droit administrateur.**
 3. Windows peut afficher SmartScreen (exécutable non signé) : **Informations complémentaires**
    puis **Exécuter quand même**.
